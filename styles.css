@@ -10,6 +10,8 @@ body {
     line-height: 1.6;
     background-color: #f0f8ff;
     color: #333;
+    /* Reserve espacio en la parte inferior para el footer fijo */
+    padding-bottom: 60px;
 }
 
 /* Encabezado y Navegación */
@@ -79,7 +81,11 @@ footer {
     padding: 1rem 0;
     background-color: #333;
     color: white;
-    margin-top: auto;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: 1000;
 }
 
 /* Estilos específicos para tarjetas de doctores */
