@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <li><a href="doctores.html">Doctores</a></li>
                     <li><a href="boletin.html">Boletín</a></li>
                     <li><a href="contactanos.html">Contáctanos</a></li>
+                    <li><a href="PreguntasFrequentes.html">Preguntas Frecuentes</a></li>
                 </ul>
             </nav>
         </div>
